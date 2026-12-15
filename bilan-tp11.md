@@ -23,8 +23,8 @@
 |-----------------------------------------|--------|
 | Mme Benali via le point de terminaison  | 0.8899 (repartiteur local, port 5010) |
 | Mme Benali via le deploiement vert (v2) | 0.8917 |
-| 200 appels a 90 / 10 : bleu / vert      | 181 / 19 |
-| Latence mediane vue du client           | 80 ms (200 appels) |
+| 200 appels a 90 / 10 : bleu / vert      | 183 / 17 |
+| Latence mediane vue du client           | 93 ms (200 appels) |
 
 ## Couts (parcours A) ou equivalent (parcours B)
 - Estimation couts.py pour la seance : 1.36 USD (1.4 % du credit)
